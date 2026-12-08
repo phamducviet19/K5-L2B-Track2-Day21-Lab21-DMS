@@ -46,10 +46,10 @@ Kết quả mong đợi:
 
 ## Đóng góp
 
-| Mã | Họ tên | MSSV | Vai trò | Đóng góp |
-|---|---|---|---|---|
-| A | Phạm Đức Việt | 2A202603265 | Annotator c1 | Gán state/landmark c1, sửa flag và tham gia phân xử c1. |
-| B | Nguyễn Thái Đức | 2A202603293 | Annotator c2 | Gán state/landmark c2, sửa state mắt và group landmark. |
-| C | Trần Trọng Hoàng Vũ | 2A202603261 | Annotator c3 | Gán ca occlusion, sửa event/visibility/group và hỗ trợ phiếu QC. |
-| D | Phan Hải Đăng | 2A202603229 | Annotator độc lập c1-r2 | Gán độc lập overlap và tham gia phân xử c1. |
-| E | Trần Anh Tùng | 2A202603280 | Data Engineer, Reviewer/QC, Report | Làm sạch ZIP, normalize/check/compare/QC, review flag và tổng hợp bài nộp. |
+| Thành viên | Vai trò | Đóng góp |
+|---|---|---|
+| A | Annotator c1 | Gán state/landmark c1, sửa flag và tham gia phân xử c1. |
+| B | Annotator c2 | Gán state/landmark c2, sửa state mắt và group landmark. |
+| C | Annotator c3 | Gán ca occlusion, sửa event/visibility/group và hỗ trợ phiếu QC. |
+| D | Annotator độc lập c1-r2 | Gán độc lập overlap và tham gia phân xử c1. |
+| E | Data Engineer, Reviewer/QC, Report | Làm sạch ZIP, normalize/check/compare/QC, review flag và tổng hợp bài nộp. |
