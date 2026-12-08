@@ -1,0 +1,22 @@
+# Mẫu số theo reports/before/summary.json. Lỗi frame được khử trùng lặp theo
+# frame. BAD_GROUP làm cả 50 point của face không truy vết được nên tính 50 lỗi.
+layers:
+  - name: A_state_frames
+    sample_n: 1440
+    confirmed_errors: 401
+  - name: A_landmark_points
+    sample_n: 600
+    confirmed_errors: 600
+  - name: B_events
+    sample_n: 6
+    confirmed_errors: 3
+    critical_unresolved: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "State: 401 unique affected frames after deduplicating overlapping flags."
+  - "Landmark: all 12 faces had BAD_GROUP in before; 12 x 50 expected points."
+  - "Event: three confirmed interval errors among six exported intervals."

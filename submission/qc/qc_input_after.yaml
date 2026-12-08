@@ -1,0 +1,21 @@
+# Mẫu số theo reports/after/summary.json. Ba flag còn lại đã được reviewer xác
+# nhận là partial-boundary/occlusion hợp lệ, không phải confirmed error.
+layers:
+  - name: A_state_frames
+    sample_n: 1440
+    confirmed_errors: 0
+  - name: A_landmark_points
+    sample_n: 600
+    confirmed_errors: 0
+  - name: B_events
+    sample_n: 5
+    confirmed_errors: 0
+    critical_unresolved: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "All 30 reviewed flags are fixed or false positive; none unresolved."
+  - "A/D overlap adjudicated: 0 frame errors, event F1 1.0, 150/150 landmark points within tolerance."
